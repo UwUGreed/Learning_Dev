@@ -1,0 +1,8 @@
+
+cd ..
+
+for folder in week*;do
+	rm "$folder/ReadME.md"
+	echo "removed from $folder"
+		
+done

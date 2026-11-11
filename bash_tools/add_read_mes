@@ -1,0 +1,5 @@
+
+for folder in week*;do
+
+		echo "filler" >> "$folder/README.md"
+done
