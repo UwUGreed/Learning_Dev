@@ -1,4 +1,4 @@
-#ifndef COMAPRE_H
+#ifndef COMPARE_H
 #define COMPARE_H
 
 #include <stdint.h>

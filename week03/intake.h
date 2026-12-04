@@ -3,6 +3,6 @@
 
 #include <stdint.h>
 //declare functions below
-
+void intake(char *args[]);
 
 #endif

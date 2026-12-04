@@ -19,13 +19,19 @@ int main (int numargs,char *args[]){
         help();
         return 0;
     }
+    //verify usage
+    else if(strcmp(args[1], "--scan") != 0){
+        help();
+        return 0;
+    }
+   //check for a -h
     for(int i=0;i<numargs;i++){
         if (strcmp(args[i], "-h") == 0){
             help();
             return 0;
-        }
-    }
-
+         }
+     }
     
+    intake(args);
 
 }
